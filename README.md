@@ -14,6 +14,4 @@ print(f"Δv = {total_dv:.1f} m/s; coast = {time_s / 3600:.2f} h")
 
 All quantities use SI units. Run `python -m unittest -v test_project.py` from the repository root.
 
-The calculation assumes ideal instantaneous impulses, circular endpoint orbits, and a two-body environment. It excludes plane changes, finite burns, perturbations, operational margins, and propulsion performance. It is a first-order estimate, not a mission design or validated trajectory.
-
-AI assistance contributed to parts of the implementation and documentation. Check the assumptions and independently validate any trajectory use. See [LICENSE](LICENSE).
+The calculation assumes ideal instantaneous impulses, circular endpoint orbits, and a two-body environment. It excludes plane changes, finite burns, perturbations, operational margins, and propulsion performance. It is a first-order estimate, not a mission design or validated trajectory. Check the assumptions and independently validate any trajectory use. See [LICENSE](LICENSE).
